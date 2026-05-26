@@ -3,6 +3,6 @@ const app = express();
 
 app.get("/", (req, res)=>{
 
-  req.send("Home Page");
+  res.send("Home Page");
 
 });
