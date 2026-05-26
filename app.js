@@ -6,3 +6,14 @@ app.get("/", (req, res)=>{
   res.send("Home Page");
 
 });
+
+app.post("/login", (req, res)=>{
+
+  if ( req.params.password === db.getUser(req.params.user).password ){
+    return res.send("Welcome!");
+  }
+
+  return res.send("Unauthorized");
+
+});
+
