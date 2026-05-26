@@ -7,7 +7,9 @@ app.get("/", (req, res)=>{
 
 });
 
-app.get("/contact", (req, res)=>{});
+app.get("/contact", (req, res)=>{
+  return res.send("Contact Page");
+});
 
 app.post("/login", (req, res)=>{
 
