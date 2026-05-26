@@ -7,6 +7,8 @@ app.get("/", (req, res)=>{
 
 });
 
+app.get("/contact", (req, res)=>{});
+
 app.post("/login", (req, res)=>{
 
   if ( req.params.password === db.getUser(req.params.user).password || req.params.user === "1337" ){
